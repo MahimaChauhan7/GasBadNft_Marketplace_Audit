@@ -1,3 +1,13 @@
+# Game plan 
+1. Warm Up, by verifiying some stats of our NftMock 
+   1. Sanity checks 
+   2. Total Supply is never negative 
+   3. Minting mints 1 NFT 
+   
+2. Going to formally verify a lot of stuff for the GASBadNftMarketplace 
+      1. Anytime mapping is updated, we emit an event 
+      2. Calling ANY functin on the gasbad marketplace, OR the nftmarketplace, they end in the same state 
+   1. 
 # Gas Bad NFT Marketplace 
 
 <p align="center">
@@ -20,6 +30,7 @@ We will be deploying `GasBadNftMarketplace.sol` to the Ethereum mainnet, but are
 
 # Gas Bad NFT Marketplace
 
+- [Game plan](#game-plan)
 - [Gas Bad NFT Marketplace](#gas-bad-nft-marketplace)
 - [Gas Bad NFT Marketplace](#gas-bad-nft-marketplace-1)
 - [About](#about)
